@@ -1,0 +1,19 @@
+/* src/globals.css */
+@import "tailwindcss";
+
+:root {
+  --background: #0f172a; 
+  --foreground: #f1f5f9; 
+}
+
+html, body {
+  @apply min-h-screen bg-[var(--background)] text-[var(--foreground)] m-0 p-0 font-sans;
+}
+
+.container {
+  @apply max-w-7xl mx-auto px-4;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition;
+}
